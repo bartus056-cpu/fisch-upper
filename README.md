@@ -17,3 +17,7 @@ Zrodla danych:
 - Obserwacje IMGW: https://danepubliczne.imgw.pl/api/data/synop
 - Wodowskazy IMGW: https://danepubliczne.imgw.pl/api/data/hydro
 - OpenStreetMap: https://www.openstreetmap.org/
+
+## Zasady społeczności
+
+Fisch Upper to otwarty projekt społecznościowy. Zasady korzystania z kodu, publikowania modyfikacji i ograniczenia komercyjne są opisane w pliku [LICENSE.md](LICENSE.md).
